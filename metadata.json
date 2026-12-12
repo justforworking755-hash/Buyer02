@@ -1,0 +1,8 @@
+{
+  "name": "Little Arabia Restaurant",
+  "description": "Independent digital redesign concept for Little Arabia Restaurant in Shantinagar, Dhaka — presenting Arabian cuisine, sharing platters, and hospitality through modern editorial dining.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
